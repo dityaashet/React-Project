@@ -1,0 +1,109 @@
+.body{
+    flex: 4;
+    display: flex;
+    flex-direction: row;
+    font-family: sans-serif;
+}
+.box1{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 5px 0px 5px 5px;
+    border: none;
+
+
+}
+.box2{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 5px 0px 5px 0px;
+    border-right:2px dashed #80808074;
+    border-left: 2px dashed #80808074;
+    border-top:none;
+    border-bottom: none;
+    ;
+    
+}
+.box3{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-left-style: dashed red;
+    margin: 5px 5px 5px 0px;
+    border: none;
+}
+.image1{
+    flex: 1;
+    display: flex;
+    border: 3px solid white;
+    outline: 5px solid whitesmoke;
+    margin: 10px;
+}
+.image2{
+    flex: 1;
+    display: flex;
+    border: 3px solid white;
+    outline: 5px solid whitesmoke;
+    margin: 10px;
+    
+
+}
+.image3{
+    flex: 1;
+    display: flex;
+    border: 3px solid white;
+    outline: 5px solid whitesmoke;
+    margin: 10px;
+
+}
+
+.image1 img{
+    height: 100%;
+    width: 100%;
+   
+}
+.image2 img{
+    height: 100%;
+    width: 100%;
+    
+
+}
+.image3 img{
+    height: 100%;
+    width: 100%;
+    
+
+}
+.label1{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.price1{
+    display: flex;
+    font-weight: bold;
+    color: rgb(213, 7, 79);
+    
+}
+
+.price2{
+    display: flex;
+    font-weight: bold;
+    color: orangered;
+    
+}
+.desri1{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    justify-self: center;
+    margin: 5px;
+}

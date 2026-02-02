@@ -1,0 +1,14 @@
+/* *{
+    div{
+        border: 1px solid;
+    }
+} */
+
+.main{
+    width: 600px;
+    height: 60vh;
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(245, 245, 245);
+    border-radius: 40px;
+}

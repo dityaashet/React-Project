@@ -1,0 +1,96 @@
+
+.list{
+    flex: 3;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 10px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+.all{
+    flex: 2;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+}
+
+.burger{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+
+}
+
+.coffee{
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.fastfood{
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.pizza{
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+}
+
+.salad{
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.img-burger{
+    flex: 2;
+    display: flex;
+    align-items: center;
+}
+.img-coffee{
+    flex: 2;
+    display: flex;
+    align-items: center;
+}
+.img-fastfood{
+    flex: 2;
+    display: flex;
+    align-items: center;
+    color: red;
+}
+.img-pizza{
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+.img-salad{
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+#br1{
+    display: flex;
+    align-items: center;
+    justify-self: end;
+}
+
+#br2{
+    display: flex;
+    align-items: center;
+    justify-self: end;
+    color: red;
+}

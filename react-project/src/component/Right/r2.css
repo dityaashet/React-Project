@@ -1,0 +1,64 @@
+
+.r2{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    outline: 0.1px solid;
+    margin: 10px;
+    border-radius: 10px;
+}
+.pr2{
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+    border: none;
+}
+.chr1{
+    flex: 1;
+    margin: 10px;
+    display: flex;
+    border: none;
+}
+.chr2{
+    flex: 1;
+    margin: 10px;
+    display: flex;
+    border: none;
+}
+.chr3{
+    flex: 1;
+    margin: 10px;
+    display: flex;
+    border: none;
+}
+.chr1 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+.chr2 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}.chr3 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+.labels{
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+    font-family: sans-serif;
+    font-size: 14px;
+    border: none;
+    
+}
+.label2{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 10px 0px 10px;
+    border: none;
+}

@@ -1,0 +1,31 @@
+.booking{
+    flex: 3;
+    display: flex;
+    
+}
+
+.p2{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.img2{
+    flex: 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.label2{
+    flex: 1;
+    display: flex;
+    /* align-items: start; */
+    align-self: center;
+}
+.green{
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    color: green;
+}
